@@ -3,23 +3,23 @@
     "rank": 1,
     "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
     "hunter": "Deborah Reynaldo",
-    "recebido": 1762685.7259,
+    "recebido": 1762685.7259000002,
     "provisionado": 1906202.87,
-    "realizado": 0.9247104563954411,
-    "dif": 143517.14410000015,
+    "realizado": 0.9247104563954414,
+    "dif": 143517.14409999992,
     "meta_hoje": 1906202.87,
-    "realizado_hoje": 0.9247104563954411
+    "realizado_hoje": 0.9247104563954414
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/1moW9yOCdmy9UHw-rsSgdCW_606gKzU0G",
     "hunter": "Izabela Mattano",
-    "recebido": 1243714.0167000003,
+    "recebido": 1243714.0167,
     "provisionado": 1346375.74,
-    "realizado": 0.9237495743201674,
-    "dif": 102661.72329999972,
+    "realizado": 0.9237495743201671,
+    "dif": 102661.72329999995,
     "meta_hoje": 1346375.74,
-    "realizado_hoje": 0.9237495743201674
+    "realizado_hoje": 0.9237495743201671
   },
   {
     "rank": 3,
@@ -36,11 +36,11 @@
     "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
-    "recebido": 746444.3412,
+    "recebido": 746444.3411999999,
     "provisionado": 836663.98,
-    "realizado": 0.8921674161232566,
-    "dif": 90219.63879999996,
+    "realizado": 0.8921674161232565,
+    "dif": 90219.63880000007,
     "meta_hoje": 836663.98,
-    "realizado_hoje": 0.8921674161232566
+    "realizado_hoje": 0.8921674161232565
   }
 ]
