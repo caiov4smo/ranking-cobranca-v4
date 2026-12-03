@@ -4,43 +4,43 @@
     "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
     "hunter": "Deborah Reynaldo",
     "recebido": 1765175.2934000003,
-    "provisionado": 1905101.5,
-    "realizado": 0.9265518364244636,
-    "dif": 139926.20659999968,
-    "meta_hoje": 1905101.5,
-    "realizado_hoje": 0.9265518364244636
+    "provisionado": 1902079.43,
+    "realizado": 0.9280239644881709,
+    "dif": 136904.13659999962,
+    "meta_hoje": 1902079.43,
+    "realizado_hoje": 0.9280239644881709
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/1moW9yOCdmy9UHw-rsSgdCW_606gKzU0G",
     "hunter": "Izabela Mattano",
-    "recebido": 1244666.2802,
-    "provisionado": 1351043.25,
-    "realizado": 0.9212630907263701,
-    "dif": 106376.96980000008,
-    "meta_hoje": 1351043.25,
-    "realizado_hoje": 0.9212630907263701
+    "recebido": 1244666.2802000002,
+    "provisionado": 1351531.83,
+    "realizado": 0.9209300532714795,
+    "dif": 106865.54979999992,
+    "meta_hoje": 1351531.83,
+    "realizado_hoje": 0.9209300532714795
   },
   {
     "rank": 3,
-    "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
-    "hunter": "Gerson Xavier",
-    "recebido": 779545.4584000001,
-    "provisionado": 866517.78,
-    "realizado": 0.8996300784503234,
-    "dif": 86972.32159999991,
-    "meta_hoje": 866517.78,
-    "realizado_hoje": 0.8996300784503234
-  },
-  {
-    "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
     "recebido": 746156.3142,
-    "provisionado": 831062.47,
-    "realizado": 0.8978342075776807,
-    "dif": 84906.15579999995,
-    "meta_hoje": 831062.47,
-    "realizado_hoje": 0.8978342075776807
+    "provisionado": 829892.73,
+    "realizado": 0.8990997115976664,
+    "dif": 83736.41579999996,
+    "meta_hoje": 829892.73,
+    "realizado_hoje": 0.8990997115976664
+  },
+  {
+    "rank": 4,
+    "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
+    "hunter": "Gerson Xavier",
+    "recebido": 780101.7164000002,
+    "provisionado": 870221.01,
+    "realizado": 0.8964409126366647,
+    "dif": 90119.29359999986,
+    "meta_hoje": 870221.01,
+    "realizado_hoje": 0.8964409126366647
   }
 ]
