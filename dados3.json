@@ -103,10 +103,10 @@
     "dt_dia": "2026-12-11",
     "num_dia": 11,
     "meta_dia": 11238.99,
-    "realizado_dia": 19346.02,
+    "realizado_dia": 33956.03,
     "meta_acumulada": 1640469.09,
-    "realizado_acumulado": 238298.39,
-    "pct_atingido_acumulado": 14.52,
+    "realizado_acumulado": 252908.4,
+    "pct_atingido_acumulado": 15.41,
     "status_meta": "Abaixo da Meta"
   }
 ]
