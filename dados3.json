@@ -72,11 +72,11 @@
   {
     "dt_dia": "2026-12-08",
     "num_dia": 8,
-    "meta_dia": 101702.6,
+    "meta_dia": 78800.73,
     "realizado_dia": 65909,
-    "meta_acumulada": 479244.04,
+    "meta_acumulada": 456342.17,
     "realizado_acumulado": 142322.06,
-    "pct_atingido_acumulado": 29.69,
+    "pct_atingido_acumulado": 31.18,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -84,9 +84,9 @@
     "num_dia": 9,
     "meta_dia": 45982.62,
     "realizado_dia": 20686.2,
-    "meta_acumulada": 525226.65,
+    "meta_acumulada": 502324.79,
     "realizado_acumulado": 163008.26,
-    "pct_atingido_acumulado": 31.03,
+    "pct_atingido_acumulado": 32.45,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -94,9 +94,9 @@
     "num_dia": 10,
     "meta_dia": 238555.83,
     "realizado_dia": 58564.76,
-    "meta_acumulada": 763782.48,
+    "meta_acumulada": 740880.62,
     "realizado_acumulado": 221573.02,
-    "pct_atingido_acumulado": 29,
+    "pct_atingido_acumulado": 29.9,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -104,9 +104,9 @@
     "num_dia": 11,
     "meta_dia": 47438.04,
     "realizado_dia": 67181.57,
-    "meta_acumulada": 811220.52,
+    "meta_acumulada": 788318.66,
     "realizado_acumulado": 288754.59,
-    "pct_atingido_acumulado": 35.59,
+    "pct_atingido_acumulado": 36.62,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -114,9 +114,9 @@
     "num_dia": 12,
     "meta_dia": 19021.17,
     "realizado_dia": 33060.3,
-    "meta_acumulada": 830241.68,
+    "meta_acumulada": 807339.82,
     "realizado_acumulado": 321814.89,
-    "pct_atingido_acumulado": 38.76,
+    "pct_atingido_acumulado": 39.86,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -124,9 +124,9 @@
     "num_dia": 13,
     "meta_dia": 2346.22,
     "realizado_dia": 0,
-    "meta_acumulada": 832587.91,
+    "meta_acumulada": 809686.04,
     "realizado_acumulado": 321814.89,
-    "pct_atingido_acumulado": 38.65,
+    "pct_atingido_acumulado": 39.74,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -134,15 +134,15 @@
     "num_dia": 14,
     "meta_dia": 31317.32,
     "realizado_dia": 10451.33,
-    "meta_acumulada": 863905.23,
+    "meta_acumulada": 841003.37,
     "realizado_acumulado": 332266.22,
-    "pct_atingido_acumulado": 38.46,
+    "pct_atingido_acumulado": 39.5,
     "status_meta": "Abaixo da Meta"
   },
   {
     "dt_dia": "2026-12-15",
     "num_dia": 15,
-    "meta_dia": 83815.08,
+    "meta_dia": 106716.94,
     "realizado_dia": 0,
     "meta_acumulada": 947720.31,
     "realizado_acumulado": 332266.22,
