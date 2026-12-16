@@ -133,10 +133,10 @@
     "dt_dia": "2026-12-14",
     "num_dia": 14,
     "meta_dia": 29011.06,
-    "realizado_dia": 33018.03,
+    "realizado_dia": 114853.16,
     "meta_acumulada": 766932.59,
-    "realizado_acumulado": 403646.65,
-    "pct_atingido_acumulado": 52.63,
+    "realizado_acumulado": 485481.78,
+    "pct_atingido_acumulado": 63.3,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -145,8 +145,8 @@
     "meta_dia": 140153.77,
     "realizado_dia": 41736.83,
     "meta_acumulada": 907086.36,
-    "realizado_acumulado": 445383.48,
-    "pct_atingido_acumulado": 49.1,
+    "realizado_acumulado": 527218.61,
+    "pct_atingido_acumulado": 58.12,
     "status_meta": "Abaixo da Meta"
   },
   {
@@ -155,8 +155,8 @@
     "meta_dia": 44695.1,
     "realizado_dia": 65544.38,
     "meta_acumulada": 951781.46,
-    "realizado_acumulado": 510927.86,
-    "pct_atingido_acumulado": 53.68,
+    "realizado_acumulado": 592762.99,
+    "pct_atingido_acumulado": 62.27,
     "status_meta": "Abaixo da Meta"
   }
 ]
