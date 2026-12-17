@@ -7,30 +7,30 @@
     "provisionado": 1092466.61,
     "realizado": 0.5292291056840629,
     "dif": 514301.4830000001,
-    "meta_hoje": 666824.17,
-    "realizado_hoje": 0.8670428472921129
+    "meta_hoje": 683670.97,
+    "realizado_hoje": 0.845677456510988
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
     "hunter": "Gerson Xavier",
-    "recebido": 404342.8199,
+    "recebido": 404342.81989999994,
     "provisionado": 825165.46,
-    "realizado": 0.49001423290305923,
-    "dif": 420822.64009999996,
-    "meta_hoje": 544298.62,
-    "realizado_hoje": 0.7428694562922096
+    "realizado": 0.4900142329030592,
+    "dif": 420822.6401,
+    "meta_hoje": 557826.96,
+    "realizado_hoje": 0.7248534920219704
   },
   {
     "rank": 3,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
-    "recebido": 389208.2468000001,
+    "recebido": 389208.2468,
     "provisionado": 813594.72,
-    "realizado": 0.478380989001502,
-    "dif": 424386.4731999999,
-    "meta_hoje": 501650.25,
-    "realizado_hoje": 0.775855781592853
+    "realizado": 0.47838098900150194,
+    "dif": 424386.47319999995,
+    "meta_hoje": 511200.12,
+    "realizado_hoje": 0.7613618064095916
   },
   {
     "rank": 4,
@@ -40,7 +40,7 @@
     "provisionado": 1886852.21,
     "realizado": 0.47222152279748497,
     "dif": 995839.9861000001,
-    "meta_hoje": 1109773.63,
-    "realizado_hoje": 0.8028774515934389
+    "meta_hoje": 1148443.28,
+    "realizado_hoje": 0.7758434738718658
   }
 ]
