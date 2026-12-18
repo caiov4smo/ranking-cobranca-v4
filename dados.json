@@ -3,23 +3,23 @@
     "rank": 1,
     "foto": "https://lh3.googleusercontent.com/d/1moW9yOCdmy9UHw-rsSgdCW_606gKzU0G",
     "hunter": "Izabela Mattano",
-    "recebido": 610270.0957,
+    "recebido": 610270.0957000001,
     "provisionado": 1088235.39,
-    "realizado": 0.5607886871791589,
-    "dif": 477965.29429999995,
+    "realizado": 0.560788687179159,
+    "dif": 477965.29429999983,
     "meta_hoje": 715253.9,
-    "realizado_hoje": 0.8532216261945582
+    "realizado_hoje": 0.8532216261945584
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
     "hunter": "Gerson Xavier",
-    "recebido": 424442.9084,
+    "recebido": 424442.9084000001,
     "provisionado": 819699.56,
     "realizado": 0.517803020901951,
-    "dif": 395256.65160000004,
+    "dif": 395256.6516,
     "meta_hoje": 573321.13,
-    "realizado_hoje": 0.7403231560643858
+    "realizado_hoje": 0.7403231560643859
   },
   {
     "rank": 3,
@@ -36,11 +36,11 @@
     "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
-    "recebido": 416817.80480000004,
+    "recebido": 416817.8048,
     "provisionado": 827300.4,
-    "realizado": 0.503828844758204,
-    "dif": 410482.5952,
+    "realizado": 0.5038288447582039,
+    "dif": 410482.59520000004,
     "meta_hoje": 536199.07,
-    "realizado_hoje": 0.7773564486040606
+    "realizado_hoje": 0.7773564486040605
   }
 ]
