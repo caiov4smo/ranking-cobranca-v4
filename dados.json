@@ -7,19 +7,19 @@
     "provisionado": 1096048.48,
     "realizado": 0.5964243681994796,
     "dif": 442338.4578,
-    "meta_hoje": 723620.83,
-    "realizado_hoje": 0.9033875133196484
+    "meta_hoje": 848397.62,
+    "realizado_hoje": 0.7705231683700385
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
     "hunter": "Deborah Reynaldo",
-    "recebido": 1054607.6954,
+    "recebido": 1054607.6954000003,
     "provisionado": 1890761.54,
-    "realizado": 0.5577687471895584,
-    "dif": 836153.8446,
-    "meta_hoje": 1232671.55,
-    "realizado_hoje": 0.8555463906017787
+    "realizado": 0.5577687471895585,
+    "dif": 836153.8445999997,
+    "meta_hoje": 1428468.96,
+    "realizado_hoje": 0.7382783420089158
   },
   {
     "rank": 3,
@@ -29,18 +29,18 @@
     "provisionado": 807082.03,
     "realizado": 0.5527235048214368,
     "dif": 360988.8217,
-    "meta_hoje": 564692.68,
-    "realizado_hoje": 0.7899751919929262
+    "meta_hoje": 656329.49,
+    "realizado_hoje": 0.679678751445406
   },
   {
     "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
-    "recebido": 440899.6687999999,
+    "recebido": 440899.6688,
     "provisionado": 824186.96,
-    "realizado": 0.5349510368375641,
-    "dif": 383287.29120000004,
-    "meta_hoje": 530249.82,
-    "realizado_hoje": 0.8314942356793256
+    "realizado": 0.5349510368375642,
+    "dif": 383287.2912,
+    "meta_hoje": 640052.49,
+    "realizado_hoje": 0.6888492360993705
   }
 ]
