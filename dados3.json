@@ -193,10 +193,20 @@
     "dt_dia": "2026-12-20",
     "num_dia": 20,
     "meta_dia": 66265.04,
-    "realizado_dia": 0,
+    "realizado_dia": 2700,
     "meta_acumulada": 1011235.38,
-    "realizado_acumulado": 679843.65,
-    "pct_atingido_acumulado": 67.22,
+    "realizado_acumulado": 682543.65,
+    "pct_atingido_acumulado": 67.49,
+    "status_meta": "Abaixo da Meta"
+  },
+  {
+    "dt_dia": "2026-12-21",
+    "num_dia": 21,
+    "meta_dia": 37145.96,
+    "realizado_dia": 0,
+    "meta_acumulada": 1048381.33,
+    "realizado_acumulado": 682543.65,
+    "pct_atingido_acumulado": 65.1,
     "status_meta": "Abaixo da Meta"
   }
 ]
