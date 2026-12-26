@@ -23,6 +23,17 @@
   },
   {
     "rank": 3,
+    "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
+    "hunter": "Deborah Reynaldo",
+    "recebido": 1301124.8719,
+    "provisionado": 1894046.31,
+    "realizado": 0.6869551525907516,
+    "dif": 592921.4381000001,
+    "meta_hoje": 1696709.56,
+    "realizado_hoje": 0.7668518540674691
+  },
+  {
+    "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
     "hunter": "Gerson Xavier",
     "recebido": 548621.0209,
@@ -31,16 +42,5 @@
     "dif": 250078.14910000004,
     "meta_hoje": 745567.61,
     "realizado_hoje": 0.7358434212290955
-  },
-  {
-    "rank": 4,
-    "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
-    "hunter": "Deborah Reynaldo",
-    "recebido": 1300758.0259,
-    "provisionado": 1894046.31,
-    "realizado": 0.6867614688365249,
-    "dif": 593288.2841,
-    "meta_hoje": 1696709.56,
-    "realizado_hoje": 0.766635643816376
   }
 ]
