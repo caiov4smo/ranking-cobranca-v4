@@ -4,43 +4,43 @@
     "foto": "https://lh3.googleusercontent.com/d/1moW9yOCdmy9UHw-rsSgdCW_606gKzU0G",
     "hunter": "Izabela Mattano",
     "recebido": 847928.631,
-    "provisionado": 1118696.45,
-    "realizado": 0.7579613138130545,
-    "dif": 270767.8189999999,
-    "meta_hoje": 1030345.54,
-    "realizado_hoje": 0.8229555989537258
+    "provisionado": 1118078.16,
+    "realizado": 0.7583804615233698,
+    "dif": 270149.52899999986,
+    "meta_hoje": 1029776.08,
+    "realizado_hoje": 0.8234106884673414
   },
   {
     "rank": 2,
     "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
     "hunter": "Luana Santos",
     "recebido": 591684.219,
-    "provisionado": 806578.67,
-    "realizado": 0.7335728565695891,
-    "dif": 214894.451,
-    "meta_hoje": 754065.73,
-    "realizado_hoje": 0.7846586782295492
+    "provisionado": 806132.88,
+    "realizado": 0.7339785210100847,
+    "dif": 214448.66099999996,
+    "meta_hoje": 753648.96,
+    "realizado_hoje": 0.7850925966911705
   },
   {
     "rank": 3,
-    "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
-    "hunter": "Deborah Reynaldo",
-    "recebido": 1301837.8879,
-    "provisionado": 1894087.38,
-    "realizado": 0.687316700193631,
-    "dif": 592249.4920999999,
-    "meta_hoje": 1696746.36,
-    "realizado_hoje": 0.7672554475967757
-  },
-  {
-    "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
     "hunter": "Gerson Xavier",
     "recebido": 548621.0209,
-    "provisionado": 798716.49,
-    "realizado": 0.6868782950756407,
-    "dif": 250095.4691,
-    "meta_hoje": 745583.78,
-    "realizado_hoje": 0.7358274624751091
+    "provisionado": 798275.05,
+    "realizado": 0.6872581335217729,
+    "dif": 249654.02910000004,
+    "meta_hoje": 745171.7,
+    "realizado_hoje": 0.7362343751111322
+  },
+  {
+    "rank": 4,
+    "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
+    "hunter": "Deborah Reynaldo",
+    "recebido": 1301837.8879,
+    "provisionado": 1895592.91,
+    "realizado": 0.6867708151008014,
+    "dif": 593755.0221,
+    "meta_hoje": 1698360.95,
+    "realizado_hoje": 0.7665260367061548
   }
 ]
