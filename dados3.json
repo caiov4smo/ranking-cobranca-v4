@@ -283,10 +283,10 @@
     "dt_dia": "2026-12-29",
     "num_dia": 29,
     "meta_dia": 40927.2,
-    "realizado_dia": 0,
+    "realizado_dia": 6005.66,
     "meta_acumulada": 1188821.38,
-    "realizado_acumulado": 950349.82,
-    "pct_atingido_acumulado": 79.94,
+    "realizado_acumulado": 956355.48,
+    "pct_atingido_acumulado": 80.44,
     "status_meta": "Abaixo da Meta"
   }
 ]
