@@ -303,10 +303,10 @@
     "dt_dia": "2026-12-31",
     "num_dia": 31,
     "meta_dia": 2770.22,
-    "realizado_dia": 7186,
+    "realizado_dia": 30755.15,
     "meta_acumulada": 1214624,
-    "realizado_acumulado": 1002118,
-    "pct_atingido_acumulado": 82.5,
+    "realizado_acumulado": 1025687.15,
+    "pct_atingido_acumulado": 84.44,
     "status_meta": "Abaixo da Meta"
   }
 ]
