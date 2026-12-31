@@ -4,43 +4,43 @@
     "foto": "https://lh3.googleusercontent.com/d/1moW9yOCdmy9UHw-rsSgdCW_606gKzU0G",
     "hunter": "Izabela Mattano",
     "recebido": 989874.6367,
-    "provisionado": 1111928.49,
-    "realizado": 0.8902322816640844,
-    "dif": 122053.85329999996,
-    "meta_hoje": 1111928.49,
-    "realizado_hoje": 0.8902322816640844
+    "provisionado": 1111835.05,
+    "realizado": 0.890307097891904,
+    "dif": 121960.41330000001,
+    "meta_hoje": 1111835.05,
+    "realizado_hoje": 0.890307097891904
   },
   {
     "rank": 2,
-    "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
-    "hunter": "Luana Santos",
-    "recebido": 713152.6605,
-    "provisionado": 831110.27,
-    "realizado": 0.8580722513511956,
-    "dif": 117957.60950000002,
-    "meta_hoje": 831110.27,
-    "realizado_hoje": 0.8580722513511956
-  },
-  {
-    "rank": 3,
     "foto": "https://lh3.googleusercontent.com/d/1I9zHbh7UQjw0G8E62BgBM-T1SJ2_phxh",
     "hunter": "Deborah Reynaldo",
     "recebido": 1624664.5699,
-    "provisionado": 1894562.22,
-    "realizado": 0.8575408887336516,
-    "dif": 269897.65009999997,
-    "meta_hoje": 1894562.22,
-    "realizado_hoje": 0.8575408887336516
+    "provisionado": 1894042.68,
+    "realizado": 0.8577761140525091,
+    "dif": 269378.11009999993,
+    "meta_hoje": 1894042.68,
+    "realizado_hoje": 0.8577761140525091
+  },
+  {
+    "rank": 3,
+    "foto": "https://lh3.googleusercontent.com/d/119aJjplFhaXoRZEAaK7CqNJ0u9OhX_EP",
+    "hunter": "Luana Santos",
+    "recebido": 713152.6605,
+    "provisionado": 831426.39,
+    "realizado": 0.8577460002201758,
+    "dif": 118273.72950000002,
+    "meta_hoje": 831426.39,
+    "realizado_hoje": 0.8577460002201758
   },
   {
     "rank": 4,
     "foto": "https://lh3.googleusercontent.com/d/1lbvSP_l1b1DxtEhbz0ix8g83DKh2qEq0",
     "hunter": "Gerson Xavier",
-    "recebido": 632919.0379000001,
-    "provisionado": 780478.02,
-    "realizado": 0.8109376839337514,
-    "dif": 147558.9820999999,
-    "meta_hoje": 780478.02,
-    "realizado_hoje": 0.8109376839337514
+    "recebido": 634023.6379000001,
+    "provisionado": 780774.89,
+    "realizado": 0.8120440936567518,
+    "dif": 146751.25209999993,
+    "meta_hoje": 780774.89,
+    "realizado_hoje": 0.8120440936567518
   }
 ]
